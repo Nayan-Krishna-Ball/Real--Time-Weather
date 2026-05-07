@@ -1,4 +1,4 @@
-//
+
 import { useContext } from "react";
 import { FavouriteContext, LocationContext } from "../../context";
 
